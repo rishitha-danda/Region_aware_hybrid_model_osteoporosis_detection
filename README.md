@@ -228,5 +228,18 @@ This project demonstrates a **hybrid ensemble-based system** that improves osteo
 👉 Provides more accurate and clinically useful results
 
 
+## 👥 Project Credits
+
+This project was developed collaboratively as part
+of an academic research project. This repository
+is maintained as part of my personal project
+portfolio.
+
+## ⚠️ Disclaimer
+
+This system is intended for academic and research
+purposes and is not a substitute for professional
+medical diagnosis.
+
 
  
